@@ -54,7 +54,7 @@ Requirements: JDK 22, Maven (or the included `mvnw`) and a running MySQL server.
    ```sql
    CREATE DATABASE apirest;
    ```
-2. Set your own credentials in `src/main/resources/application.properties` (`spring.datasource.username` / `spring.datasource.password`). The defaults point to `localhost` with a local development user.
+2. Copy `.env.example` to `.env` and fill in your MySQL credentials (`DB_USERNAME`, `DB_PASSWORD`). `.env` is git-ignored and loaded by Spring Boot via `spring.config.import`; real environment variables work too.
 3. Start the app:
    ```bash
    ./mvnw spring-boot:run
